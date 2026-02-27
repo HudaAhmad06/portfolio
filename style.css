@@ -1,0 +1,22 @@
+body {
+font-family: Arial, sans-serif;
+  background-color: lightpink;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+header {
+  color: purple;
+  padding: 20px;
+  text-align: center;
+}
+section{
+    margin: 30px;
+}
+h1, h2, h3 {
+  padding: 0px;
+  color: purple;
+}
+a {
+  color: blue;  
+}
